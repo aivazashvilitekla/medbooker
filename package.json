@@ -41,7 +41,7 @@
   },
   "devDependencies": {
     "@angular-devkit/build-angular": "~13.2.5",
-    "@angular/cli": "~13.2.5",
+    "@angular/cli": "~21.2.12",
     "@angular/compiler-cli": "~13.2.0",
     "@schematics/angular": "~13.2.5",
     "@types/google.maps": "^3.48.7",
